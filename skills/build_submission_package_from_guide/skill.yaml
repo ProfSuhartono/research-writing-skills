@@ -1,0 +1,36 @@
+name: build_submission_package_from_guide
+title: Build a submission package from an official guide
+description: Build a proposal or application package governed by an official guide, by settling scheme eligibility from the guide itself and extracting its template, format and evidence rules into a checklist before building.
+category: Work and knowledge
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c9a13722-c196-479a-bf1d-5b5a087cc5ae
+  - message:ee0ca344-f482-4364-9bc3-da981175fb63
+  - message:assistant-msg-01a27ce5-9ae9-7169-9f06-65e467fc3fc6
+  - message:40411b63-8d76-4ed4-af77-2499245e8636
+  - message:assistant-msg-01a27ce5-c200-740f-9934-767ec6cca64c
+  - message:assistant-msg-d8ab0527-75c0-503f-88b6-94f152d2fa78
+  - message:assistant-msg-d5860683-af8d-5f51-bbad-364d0b91ced3
+  - message:assistant-msg-78fead01-e6a2-a377-5adb-786a4c9193d3
+  - message:ad12710a-532e-40a3-8299-d6fff2396194
+  - message:assistant-msg-01a28818-36e3-7b45-8ebc-e4673cb6658e
+  - message:3fb39dd3-4c16-4eb9-b041-d6f670d670e4
+  - message:b0324729-7aa3-4f77-af29-7ae60808f471
+  - message:assistant-msg-01a28826-7a68-7898-a27b-3399b3d54c0b
+  - message:assistant-msg-8c214912-f574-a86b-4892-0d9881e18fdd
+  - message:assistant-msg-a9c2dd5b-d55b-91cd-4688-4f1d640fbdb3
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next two guide governed submission packages in the window, each package is presented only after its guide checklist covers the applicable scheme, template and format provisions and evidence form, no package is rebuilt for a format or template rule the guide already stated, and no user login is requested for evidence an official source record can prove without a prescribed image form. Across the next two scheme or route recommendations in the window, the official guide composition table is quoted before any scheme is named as chosen, no scheme is presented as settled from secondary summaries or another institution announcement, no package is built for a composition that matches no scheme without being marked conditional, every covering email presented as send ready has its attachment list opened and matched to the checklist, and every issued certificate or recording the package depends on is read field by field against the clauses governing its names, affiliations and holders before the package is presented as eligible, with a repair route prepared for any required entry the issued document lacks.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-16 the user asked for a publication incentive proposal for a journal article (message:c9a13722-c196-479a-bf1d-5b5a087cc5ae) and supplied the official guide for it (message:ee0ca344-f482-4364-9bc3-da981175fb63). The proposal was presented as finished and verified against the guide (message:assistant-msg-01a27ce5-9ae9-7169-9f06-65e467fc3fc6), yet the format and template check happened only after the user asked to follow any existing template (message:40411b63-8d76-4ed4-af77-2499245e8636), and the reply then found no template for the applicable scheme and rebuilt the document to a format convention stated elsewhere in the guide (message:assistant-msg-01a27ce5-c200-740f-9934-767ec6cca64c). The same package first pursued two database screenshots through a user login card (message:assistant-msg-d8ab0527-75c0-503f-88b6-94f152d2fa78) and a reminder to fill it (message:assistant-msg-d5860683-af8d-5f51-bbad-364d0b91ced3), before a reread of the guide showed the clause required the article to be harvested in the author profile rather than any screenshot form, so official API evidence sheets closed the requirement without the login (message:assistant-msg-78fead01-e6a2-a377-5adb-786a4c9193d3). The shipped documents skill teaches format choice, evidence tied reading and checking the output, but it does not teach extracting a governing guide into a scheme, template, format and evidence checklist before the first build, or separating a fact to prove from a prescribed evidence form. This amendment adds that correction. New evidence on 2026-12-18 shows the scheme decision itself needs the guide check before any recommendation. The user asked for a consortium proposal with his institution as host and two named partners (message:ad12710a-532e-40a3-8299-d6fff2396194), and a scheme was then presented as the one to submit, with a second scheme as backup, from secondary readings and another institution announcement (message:assistant-msg-01a28818-36e3-7b45-8ebc-e4673cb6658e). The user corrected it twice, first that the chosen scheme also could not carry those partners (message:3fb39dd3-4c16-4eb9-b041-d6f670d670e4) and then that the consortium matched none of the three schemes as configured (message:b0324729-7aa3-4f77-af29-7ae60808f471). Only then was the official guide retrieved, and it showed the chosen scheme required two different partner kinds where the draft had one, the funding figures were minimums rather than the maximums earlier stated, and registration ran through the host institution mechanism (message:assistant-msg-01a28826-7a68-7898-a27b-3399b3d54c0b). The same package later had its covering email presented as ready before a recheck found three checklist attachments missing (message:assistant-msg-8c214912-f574-a86b-4892-0d9881e18fdd). This update adds settling scheme eligibility from the guide itself, with a per scheme composition table, funding floor and host mechanism checks, conditional marking for pre settlement drafts, and an attachment list gate before any send ready claim. New evidence on 2026-12-19 shows the checklist must also reach documents already issued. A check of the user's own recorded work found a copyright recording certificate issued weeks earlier that named only the individual creators, while the incentive guide clause required the institution to appear on the certificate as affiliation and rights holder, so the work was recorded yet ineligible until a recorded transfer repaired it, with a repair package prepared before the office visit (message:assistant-msg-a9c2dd5b-d55b-91cd-4688-4f1d640fbdb3). Existence of an issued document therefore does not close a clause that governs its contents. This update adds reading every issued certificate or recording field by field against the clauses for its names, affiliations and holders, and preparing the repair route with its fee and office steps when a required entry is missing.
+  review_after: 2027-01-19T00:03:00+00:00
+  reviewed_at: 2026-12-20T00:03:00+00:00
+  run_id: sirun_20261220_skill_improvement

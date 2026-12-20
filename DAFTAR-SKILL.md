@@ -1,0 +1,46 @@
+# Skill list
+
+| Skill | Description | License |
+|---|---|---|
+| [abstract-writing](skills/abstract-writing/SKILL.md) | Writing abstracts that get papers read — structured content, the 5-sentence core, and journal-specific constraints. | MIT (this repo) |
+| [aims-vs-objectives](skills/aims-vs-objectives/SKILL.md) | Distinguishing aims, objectives, hypotheses, and milestones — the hierarchy that keeps proposals logically tight. | MIT (this repo) |
+| [bioinformatics-pro](skills/bioinformatics-pro/SKILL.md) | End-to-end bioinformatics analysis — sequence QC, alignment, and omics pipelines for research data. | MIT (this repo) |
+| [biosketch-craft](skills/biosketch-craft/SKILL.md) | Writing biosketches that build reviewer confidence — personal statement, contributions, and honest positioning. | MIT (this repo) |
+| [biostatistics](skills/biostatistics/SKILL.md) | Statistical methods for biology and medicine — study design, hypothesis testing, regression, and survival analysis. | MIT (this repo) |
+| [budget-justification](skills/budget-justification/SKILL.md) | Building defensible grant budgets — personnel, equipment, indirect costs, and justifications reviewers believe. | MIT (this repo) |
+| [build_submission_package_from_guide](skills/build_submission_package_from_guide/SKILL.md) |  | MIT (this repo) |
+| [colormap-theory](skills/colormap-theory/SKILL.md) | Choosing colormaps scientifically — perceptual uniformity, color-vision deficiency, and matching map to data type. | MIT (this repo) |
+| [deep-research](skills/deep-research/SKILL.md) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, analyze, and synthesize information. Use for broad surveys, multi-angle investigations, or exhaustive comparisons. Do not use for simple factual lookups. | upstream LICENSE included |
+| [figure-captions](skills/figure-captions/SKILL.md) | Writing figure captions that make figures self-contained — what to include, ordering, and statistical reporting. | MIT (this repo) |
+| [genomics-pro](skills/genomics-pro/SKILL.md) | Genome-scale analysis — variant calling, annotation, GWAS, and structural variation for research and clinical genomics. | MIT (this repo) |
+| [geospatial-mapmaking](skills/geospatial-mapmaking/SKILL.md) | Making honest, publication-ready maps — projections, symbology, hillshading, and cartographic integrity. | MIT (this repo) |
+| [gis-workflows](skills/gis-workflows/SKILL.md) | Geographic information systems in practice — projections, spatial joins, raster analysis, and publication-quality maps. | MIT (this repo) |
+| [grammar-checker](skills/grammar-checker/SKILL.md) | Use grammar checkers effectively: tool setup, understanding suggestions, style settings, and knowing their limits. Use when polishing writing or helping others write more cleanly. | MIT (this repo) |
+| [grant-story-arc](skills/grant-story-arc/SKILL.md) | Designing a grant's narrative arc — significance, innovation, and approach woven into a compelling whole. | MIT (this repo) |
+| [humanizer](skills/humanizer/SKILL.md) | Make AI-generated text sound human: de-genericizing drafts, restoring voice, and editing for natural flow. Use when AI-assisted writing sounds robotic, verbose, or obviously generated. | MIT (this repo) |
+| [interactive-science-plots](skills/interactive-science-plots/SKILL.md) | Building interactive scientific visualizations — Plotly/Bokeh dashboards, linked views, and exploratory data apps. | MIT (this repo) |
+| [journal-formatting](skills/journal-formatting/SKILL.md) | Format an academic manuscript for a target journal or conference using its current author instructions or an editable local profile. Use for section order, layout, figures and tables, citation style, references, and submission checks. | MIT (this repo) |
+| [lab-data-management](skills/lab-data-management/SKILL.md) | Research data management for labs — storage tiers, naming, metadata, backups, and FAIR practices. | MIT (this repo) |
+| [latex-pro](skills/latex-pro/SKILL.md) | LaTeX authoring and automation — documents, templates, and programmatic generation — use for academic papers, reports, and math-heavy docs. | MIT (this repo) |
+| [literature-review-writing](skills/literature-review-writing/SKILL.md) | Writing literature reviews that synthesize — search strategy, thematic organization, critical synthesis, and gap identification. | MIT (this repo) |
+| [methods-writing](skills/methods-writing/SKILL.md) | Writing reproducible Methods sections — detail calibration, reporting standards, and the reproducibility checklist. | MIT (this repo) |
+| [note-taker](skills/note-taker/SKILL.md) | Take notes that you'll actually use: methods for meetings, lectures, reading, and research, plus processing workflows. Use when improving how you capture and retain information from any source. | MIT (this repo) |
+| [paper-structure](skills/paper-structure/SKILL.md) | Architecting a scientific paper — IMRaD logic, storyline design, and paragraph-level structure that reviewers follow. | MIT (this repo) |
+| [pdf-visual-qc](skills/pdf-visual-qc/SKILL.md) | Visual quality control for PDFs. Use when creating, revising, or reviewing any PDF where rendering and layout matter. Render pages to images and inspect layout, tables, and figures before delivery. This skill is the local amendment to the system documents skill workflow. | upstream LICENSE included |
+| [peer-review-checklist](skills/peer-review-checklist/SKILL.md) | Conducting rigorous peer review — structured evaluation, major vs minor issues, and writing reviews authors can act on. | MIT (this repo) |
+| [proposal-figures](skills/proposal-figures/SKILL.md) | Designing grant proposal figures — conceptual models, preliminary-data displays, and schematics that sell the science. | MIT (this repo) |
+| [protocol-versioning](skills/protocol-versioning/SKILL.md) | Version-controlled lab protocols — writing, reviewing, versioning, and change control for SOPs. | MIT (this repo) |
+| [publication-figures](skills/publication-figures/SKILL.md) | Designing publication-quality scientific figures — layout, typography, data-ink, and journal-ready export. | MIT (this repo) |
+| [rebuttal-writing](skills/rebuttal-writing/SKILL.md) | Writing effective rebuttals to peer review — point-by-point responses, tone, new analyses, and knowing when to concede. | MIT (this repo) |
+| [research-paper-writing](skills/research-paper-writing/SKILL.md) | Improve academic paper writing quality for ML/CV/NLP-style papers with clear section structure, paragraph flow, and reviewer-facing presentation. Use when drafting or revising Abstract, Introduction, Related Work, Method, Experiments, or Conclusion; polishing figures/tables; checking claim-support alignment; or performing self-review before submission. | upstream LICENSE included |
+| [research-source-verification](skills/research-source-verification/SKILL.md) | Verify academic references and check whether cited sources support manuscript claims. Use when checking citations, bibliography metadata, evidence for claims, or source reliability. | MIT (this repo) |
+| [research-workflows-lite](skills/research-workflows-lite/SKILL.md) | Route academic research tasks through this repository's vendored research workflows in Agent Skills clients. Use for research planning, literature review, paper drafting or review, study screening, and experiment planning when the Codex-native suite is unavailable. | MIT (this repo) |
+| [resubmission-strategy](skills/resubmission-strategy/SKILL.md) | Turning a rejected grant into a funded one — triaging reviews, the introduction to resubmission, and strategic revision. | MIT (this repo) |
+| [reviewing-code-for-science](skills/reviewing-code-for-science/SKILL.md) | Reviewing scientific code — correctness, reproducibility, numerical soundness, and constructive feedback. | MIT (this repo) |
+| [scientific-argumentation](skills/scientific-argumentation/SKILL.md) | Building rigorous scientific arguments — claim hierarchies, evidence standards, handling objections, and logical fallacies to avoid. | MIT (this repo) |
+| [simple-english](skills/simple-english/SKILL.md) | | | MIT (this repo) |
+| [specific-aims-page](skills/specific-aims-page/SKILL.md) | Writing the one-page Specific Aims — the grant's elevator pitch, structure, and the mistakes that lose reviewers in 30 seconds. | MIT (this repo) |
+| [statistical-review-checklist](skills/statistical-review-checklist/SKILL.md) | Reviewing the statistics in a manuscript — design, assumptions, multiplicity, effect sizes, and reproducibility. | MIT (this repo) |
+| [verify_manuscript_submission_state](skills/verify_manuscript_submission_state/SKILL.md) |  | MIT (this repo) |
+| [writing-assistant](skills/writing-assistant/SKILL.md) | Use AI writing assistants effectively: prompting, drafting, editing, and keeping your voice. Use when writing faster without producing generic AI-sounding text. | MIT (this repo) |
+| [zettelkasten](skills/zettelkasten/SKILL.md) | Practice the Zettelkasten method: atomic notes, unique IDs, linking, and building a thinking partner from your notes. Use when doing research, writing, or long-term knowledge work. | MIT (this repo) |

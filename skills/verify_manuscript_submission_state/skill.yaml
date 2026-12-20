@@ -1,0 +1,21 @@
+name: verify_manuscript_submission_state
+title: Verify manuscript submission state
+description: Verify a manuscript submission, decision or revision state from the journal source before stating it or drafting messages about it.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-97cd3bed-7974-b720-0610-15deb264b20e
+  - message:8f250e87-e92a-488b-8425-988a91957191
+  - message:assistant-msg-f7d4a5f4-a6b4-5853-3345-a01eb299d4a9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across at least two manuscript status reports or submission events in the window, every stated submission, decision or revision state cites the journal source identifier and date, and no stated state needs a later correction.
+    window_days: 30
+  needs_review: false
+  rationale: The submission state of two companion manuscripts was stated wrong twice on 2026-12-12 and corrected from the journal email each time. The first correction records Ayu NJ12 submitted at 09.45 WIB as submission 16485 and withdraws earlier claims that neither manuscript was submitted and that Risna would go first, leaving a drafted team message unusable (message:assistant-msg-97cd3bed-7974-b720-0610-15deb264b20e), after which the user handled the team message himself (message:8f250e87-e92a-488b-8425-988a91957191). The second correction records NJ12 desk rejected at 14.20 WIB with scope and validity unquestioned but impact below the journal threshold, and Risna NJ17 also submitted at 10.38 WIB as submission 16486 rather than held as previously claimed (message:assistant-msg-f7d4a5f4-a6b4-5853-3345-a01eb299d4a9). The mechanism is stating state from the plan and memory before checking the journal acknowledgement, and treating companion manuscripts as one state. The system email_management skill says a snippet or earlier summary is a lead and prefers transactional mail for confirmations, but no skill teaches per manuscript verification against the journal message or portal, rechecking when a same day decision may have landed, separating rejection grounds from what was not questioned, or withholding team drafts until the state is verified. This new skill adds that reusable method without personal manuscript facts.
+  review_after: 2027-01-12T04:00:26.448058+00:00
+  reviewed_at: 2026-12-13T04:00:26.448058+00:00
+  run_id: sirun_a51969fd786441b8bfe72f8e339fa78f

@@ -1,0 +1,18 @@
+# Contracts detail: workflow profiles and inquiry branch ledger
+
+Detail for `ars/shared/contracts/README.md`. Open when selecting or correcting a research workflow profile, or when working with the opt-in inquiry branch ledger.
+
+## Research-family workflow profiles (#742)
+
+- `research_workflow/research_workflow_profile.schema.json` (`research-workflow-profile/1.0`) is the closed, manuscript-blind declaration of stage applicability and vocabulary. Omitted task families resolve to `unresolved_fit`, never to applicable. The profile embeds a SHA-256 over its JSON Canonical Form with `content_sha256` replaced by 64 zeroes; persisted profile files must themselves be exact canonical bytes.
+- `research_workflow/research_workflow_profile_selection_receipt.schema.json` (`research-workflow-profile-selection-receipt/1.0`) records an append-only user selection/confirmation/fallback chain. A correction appends a new binding and one visible `profile_context_changed` stale mark per supplied prior-profile stage output. It never rewrites or removes an artifact. Newly introduced authority requirements remain attached to each mark with an explicit `authority_sensitive_reuse_gate: unmet`, so a later consumer can block that reuse until the applicable check passes.
+- `ars/shared/research_workflow_profiles/field_general.json` is the mandatory shipped fallback: every task family is unresolved except the field-general integrity gates, alternatives are unresolved, the live-branch budget is 3, and an empty authority list means “unknown; ask the user,” never “not required.” It ships with explicit English and zh-TW display names.
+
+The standard-library runtime is `scripts/research_workflow_profile.py`. Its `select` command treats an omitted `--profile` as a visibly recorded automatic fallback; an explicit profile requires `--selected-by`. `correct` consumes an explicit prior-profile binding and stage-output inventory, then emits the new receipt to stdout only. No command reads manuscript content, infers a family, changes the default workflow, or writes scholar-owned artifacts. The human usability protocol and every outcome claim remain `NOT_RUN`.
+
+## Opt-in inquiry branch ledger (#743)
+
+- `research_workflow/inquiry_branch_ledger.schema.json` (`inquiry-branch-ledger/1.0`) is the closed event-source contract for author-originated branches, parked AI-surfaced facets, explicit adoption, disposition, reopen signals, profile rebound, and first-degree artifact staleness. Dense event ids plus a canonical previous-event hash chain detect interior rewrite/reorder; the separate passport digest is the required trusted head for truncation detection.
+- `passport/inquiry_ledger_ref.schema.json` closes the optional Material Passport pointer to `{ledger_path, ledger_version, content_sha256}`. It never embeds a branch or profile and never widens a filesystem path outside the caller-supplied workspace root. Missing or mismatched targets fail visibly and unpointed candidates are ignored.
+
+The deterministic offline runtime is `scripts/inquiry_branch_ledger.py`. Replay requires every exact profile bound by the ledger so the live-branch budget is never inferred from a current default. Reopen appends contiguous deterministic stale-cause events; clearing one cause cannot clear another. Ledger/passport publication uses a stable sidecar lock and durable recovery journal. The feature is OFF unless `ARS_INQUIRY_LEDGER=1`, does not materialize before a second branch, and shows compact summaries only at the frozen Stage 1, 2.5, 4.5, or still-actionable recorded-signal moments. Behavioral and usability evidence is `NOT_RUN`.
